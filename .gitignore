@@ -11,6 +11,7 @@ release.properties
 *.jar
 *.war
 *.ear
+*.zip
 
 ### IDE — IntelliJ IDEA ###
 .idea/
